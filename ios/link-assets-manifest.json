@@ -1,0 +1,17 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "app/assets/fonts/BubbleSans-Regular.otf",
+      "sha1": "6f46ac78cbba5c535b12952015d908ee939c19d1"
+    },
+    {
+      "path": "app/assets/fonts/BubbleSansRegular.ttf",
+      "sha1": "127011a9adc32eb05c165870109c4f7335da0121"
+    },
+    {
+      "path": "app/assets/fonts/LiterRegular.ttf",
+      "sha1": "db09f798508a612df46aa7d6606b4ef4e6344652"
+    }
+  ]
+}
